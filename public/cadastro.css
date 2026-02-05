@@ -1,0 +1,152 @@
+/* cadastro.css - Estilo dark theme consistente com o fan-site The Neighbourhood */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary: #FFFFFF;        
+    --secondary: #000000;    
+    --accent: #7a41ff;         
+    --dark-bg: #111111;       
+    --gray: #222222;           
+    --light-gray: #333333;   
+    --text: #DDDDDD;           
+    --text-muted: #b4b4b4;     
+    --transition: all 0.2s ease;
+    --border-radius: 12px;
+    --shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--secondary);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: var(--dark-bg);
+    padding: 40px 35px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+    border: 1px solid rgba(122, 65, 255, 0.12);
+}
+
+h2 {
+    color: var(--primary);
+    font-size: 2.2rem;
+    margin-bottom: 35px;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--gray);
+    border-radius: var(--border-radius);
+    background: var(--light-gray);
+    color: var(--text);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+input::placeholder {
+    color: var(--text-muted);
+}
+
+input:focus {
+    border-color: var(--accent);
+    outline: none;
+    box-shadow: 0 0 12px rgba(122, 65, 255, 0.25);
+    background: #1a1a1a;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: var(--accent);
+    color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 10px;
+}
+
+button:hover {
+    background: var(--primary);
+    color: var(--secondary);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(122, 65, 255, 0.35);
+}
+
+p {
+    margin-top: 20px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+p a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+p a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+        max-width: 90%;
+    }
+
+    h2 {
+        font-size: 1.9rem;
+    }
+}
+
+/* Animações */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#mensagem-cadastro-simples, #mensagem-login-link {
+    animation: fadeIn 0.3s ease-in;
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.senha-dica {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 5px;
+    margin-bottom: 15px;
+}

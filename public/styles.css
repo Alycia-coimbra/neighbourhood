@@ -1,0 +1,599 @@
+
+/* ------------------ VARIÁVEIS GLOBAIS ------------------ */
+:root {
+    --primary: #FFFFFF;        
+    --secondary: #000000;    
+    --accent: #7a41ff;         
+    --dark-bg: #111111;       
+    --gray: #222222;           
+    --light-gray: #333333;   
+    --text: #DDDDDD;           
+    --text-muted: #b4b4b4;     
+    --transition: all 0.2s ease;
+    --border-radius: 12px;
+    --shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* ------------------ RESET E BASE ------------------ */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--secondary);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ------------------ CONTAINER PADRÃO ------------------ */
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ------------------ HEADER E NAVEGAÇÃO ------------------ */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo img {
+    height: 50px;
+    filter: brightness(1.2);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: var(--transition);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* ------------------ SESSÃO HERO ------------------ */
+.hero {
+    height: 100vh;
+    min-height: 600px;
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.6)),
+                url('https://i.ytimg.com/vi/VcSbyHW314g/maxresdefault.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-content {
+    z-index: 2;
+}
+
+.date-badge {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 15px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.hero p {
+    font-size: 1.4rem;
+    color: var(--text-muted);
+    margin-bottom: 35px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: var(--transition);
+    box-shadow: 0 5px 15px rgba(75, 0, 130, 0.4);
+}
+
+.btn:hover {
+    background: white;
+    color: var(--secondary);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(75, 0, 130, 0.6);
+}
+
+/* ------------------ SEÇÕES GERAIS ------------------ */
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 50px;
+    color: var(--primary);
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    width: 80px;
+    height: 3px;
+    background: var(--accent);
+    display: block;
+    margin: 20px auto 0;
+    border-radius: 2px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    margin-top: -30px;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.dark-bg {
+    background: var(--dark-bg);
+}
+
+/* ------------------ SOBRE / GRID ------------------ */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-text h3 {
+    font-size: 2.2rem;
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: var(--text);
+}
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.highlights .card {
+    background: rgb(66, 66, 66);
+    padding: 35px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    transition: var(--transition);
+    box-shadow: var(--shadow);
+}
+
+.highlights .card:hover {
+    transform: translateY(-10px);
+    background: var(--light-gray);
+}
+
+.highlights .card i {
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.highlights .card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+/* ------------------ MEMBROS / ARTISTS GRID ------------------ */
+.artists-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.artist-card {
+    background: var(--light-gray);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.artist-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(104, 4, 175, 0.479);
+}
+
+.artist-img {
+    position: relative;
+    height: 450px;
+    overflow: hidden;
+}
+
+.artist-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.artist-card:hover .artist-img img {
+    transform: scale(1.1);
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.artist-card:hover .overlay {
+    opacity: 1;
+}
+
+.overlay a {
+    color: white;
+    font-size: 1.8rem;
+    transition: var(--transition);
+}
+
+.overlay a:hover {
+    color: var(--accent);
+    transform: scale(1.2);
+}
+
+.info {
+    padding: 20px;
+    text-align: center;
+}
+
+.info h3 {
+    font-size: 1.5rem;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.info p {
+    color: var(--accent);
+    font-size: 1rem;
+}
+
+.info span {
+    display: block;
+    margin-top: 8px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ------------------ CARROSSEL (DISCOGRAFIA) ------------------ */
+.carousel {
+    position: relative;
+    overflow: hidden;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+}
+
+.carousel-container {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.carousel-item {
+    min-width: 100%;
+    padding: 30px;
+    background: #111;
+    text-align: center;
+}
+
+.carousel-item h3 {
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+.carousel-nav {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    padding: 0 15px;
+}
+
+.carousel-btn {
+    background: rgba(0,0,0,0.7);
+    border: none;
+    color: #fff;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-btn:hover {
+    background: #4B0082;
+}
+
+/* ------------------ TURNÊ ------------------ */
+.schedule-list {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.schedule-item {
+    display: flex;
+    align-items: center;
+    background: var(--gray);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.schedule-item:hover {
+    transform: translateX(10px);
+    background: var(--light-gray);
+}
+
+.schedule-time {
+    background: var(--accent);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    min-width: 100px;
+    text-align: center;
+    margin-right: 30px;
+}
+
+.info h3 {
+    color: var(--primary);
+}
+
+/* ------------------ INGRESSOS E BOTÕES ------------------ */
+#tickets .container {
+    text-align: center;
+}
+
+#tickets .btn {
+    margin: 15px;
+}
+
+/* ------------------ GALERIA ------------------ */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* ------------------ FOOTER ------------------ */
+footer {
+    background: #000;
+    padding: 25px 20px;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    text-align: center;
+}
+
+.social-links {
+    color: var(--text-muted);
+    font-size: 1.8rem;
+    margin: 12px 0;
+    transition: var(--transition);
+    text-align: center;
+}
+
+.social-links a {
+    color: var(--accent);
+    font-size: 1.5rem;
+    margin: 0 14px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #b0b0b0;
+}
+/* ------------------ CONTROLES DE ÁUDIO ------------------ */
+.audio-controls {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 10px 10px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    backdrop-filter: blur(10px);
+    border: 1px solid grey;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+.audio-btn {
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-size: 1.6rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.audio-btn:hover {
+    color: white;
+    transform: scale(1.4);
+}
+
+.volume-slider {
+    width: 100px;
+    accent-color: var(--accent);
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 1.8rem;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.97);
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+    }
+
+    .nav-links li {
+        padding: 15px 0;
+    }
+
+    .nav-links.active {
+        max-height: 500px;
+    }
+}
+/* ===== ESCONDER BOTÃO HAMBURGUER NO COMPUTADOR ===== */
+
+.menu-toggle {
+    display: none;
+}
+
+/* mostrar SOMENTE no mobile */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+}
+
+.map-container {
+    margin: 20px auto 15px;         
+    max-width: 800px;                
+    width: 90%;                      
+    border-radius: 10px;             
+    overflow: hidden;                
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4); 
+}
+
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: none;
+}

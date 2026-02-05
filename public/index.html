@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Neighbourhood - THE NBHD Fan Site</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="img/icon.png" type="image/png">
+</head>
+<body>
+    <!-- Áudio de fundo -->
+    <audio id="background-music" loop>
+       <source src="Sweater-Weather.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Controles de som fixos -->
+    <div class="audio-controls">
+        <button id="play-pause-btn" class="audio-btn"><i class="fas fa-play"></i></button>
+        <input type="range" id="volume-slider" class="volume-slider" min="0" max="1" step="0.05" value="0.3">
+    </div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="https://www.thenbhd.com/" class="logo">
+                    <img src="img/logo.png" alt="The Neighbourhood Logo">
+                </a>
+            <button class="menu-toggle" aria-label="Abrir menu">
+    <i class="fas fa-bars"></i>
+</button>
+
+            <ul class="nav-links">
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#members">Membros</a></li>
+                <li><a href="#discography">Discografia</a></li>
+                <li><a href="#tour">Turnê 2026</a></li>
+                <li><a href="#tickets">Ingressos</a></li>
+                <li><a href="login.html" class="login-btn">login</a></li>
+</div>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero dark vibe -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="date-badge">THE WOURLD TOUR 2026</div>
+            <h1>The Neighbourhood</h1>
+            <p>Alternative rock da Califórnia • (((((ultraSOUND))))) out now</p>
+            <a href="#tour" class="btn">Ver Datas da Turnê</a>
+        </div>
+    </section>
+    </div>
+
+    <!-- Sobre a banda -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">A História da THE NBHD</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Do underground ao mundo</h3>
+                    <p>Formada em 2011 na Califórnia, The Neighbourhood misturou indie rock, R&B e pop sombrio pra criar um som único. Com "Sweater Weather" (platina dupla).</p>
+                    <p>Após um hiato em 2022, voltaram em 2025 com Brandon Fried de volta e o novo álbum (((((ultraSOUND))))), lançado em novembro. Agora estão na THE WOURLD TOUR 2026!</p>
+                </div>
+                <div class="highlights">
+                    <div class="card"><i class="fas fa-microphone-alt"></i><h4>Jesse Rutherford</h4><p>Vocal</p></div>
+                    <div class="card"><i class="fas fa-compact-disc"></i><h4>5 Álbuns no estudio</h4><p>Incluindo ultraSOUND</p></div>
+                    <div class="card"><i class="fas fa-globe"></i><h4>Turnê Mundial</h4><p>2026</p></div>
+                    <div class="card"><i class="fas fa-users"></i><h4>+45M ouvintes</h4><p>Mensal no Spotify</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membros -->
+    <section id="members" class="section-padding dark-bg">
+        <div class="container">
+            <h2 class="section-title">Membros</h2>
+            <p class="subtitle">Atuais integrantes de 2026 e ex-integrantes</p>
+            <div class="artists-grid">
+                <div class="artist-card">
+                    <div class="artist-img">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/2018_RiP_-_The_Neighbourhood_-_by_2eight_-_3SC8723.jpg" alt="Jesse Rutherford">
+                        <div class="overlay"><a href="https://www.instagram.com/jesserutherford/"><i class="fab fa-instagram"></i></a></div>
+                    </div>
+                    <div class="info">
+                        <h3>Jesse Rutherford</h3>
+                        <p>Vocalista</p>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img">
+                        <img src="https://pbs.twimg.com/media/DMXhpOqXUAA8Vci.jpg" alt="Grupo">
+                        <div class="overlay"><a href="https://www.instagram.com/z_flexing/"><i class="fab fa-instagram"></i></a></div>
+                    </div>
+                    <div class="info">
+                        <h3>Zach Abels</h3>
+                        <p>Guitarrista</p>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img">
+                        <img src="https://brunnasousa.github.io/theNBHD_fanbase/assets/imgs/Jeremy-Freedman.jpeg" alt="grupo">
+                    </div>
+                    <div class="info">
+                        <h3>Jeremy Freedman</h3>
+                        <p>Guitarrista</p>
+                    </div>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img">
+                        <img src="https://i.pinimg.com/736x/4d/0c/a8/4d0ca8179a987650bce52b6ac579b14f.jpg" alt="grupo">
+                        <div class="overlay"><a href="#"><i class="fab fa-instagram"></i></a></div>
+                    </div>
+                    <div class="info">
+                        <h3>Mikey Margott</h3>
+                        <p>Baixista</p>
+                    </div>
+        </div>
+        <div class="artist-card">
+            <div class="artist-img">
+                <img src="https://s.yimg.com/ny/api/res/1.2/FlcxB0NsPjTLEt_Kif0Eqg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04Mjg7Y2Y9d2VicA--/https://media.zenfs.com/en/people_218/1bdd640c038243144d266114c52df550" alt="grupo">
+                <div class="overlay"><a href="#"><i class="fab fa-instagram"></i></a></div>
+            </div>
+            <div class="info">
+                <h3>Brandon Fried</h3>
+                <p>Baterista</p>
+                <span>Expulso da banda em 2022, retornou em novembro de 2024</span>
+            </div>
+        </div>
+        <div class="artist-card">
+            <div class="artist-img">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.XU398WwspWke7LxHZ1iMDwHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="grupo">
+                <div class="overlay"><a href="#"><i class="fab fa-instagram"></i></a></div>
+            </div>
+            <div class="info">
+                <div class="info">
+                    <h3>Bryan Olivver Sammis</h3>
+                    <p>Ex-baterista</p>
+                <span>Substituido por Brandon Fried, atuou na banda de 2011 á 2014</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ================= DISCOGRAFIA ================= -->
+<section id="discography" class="section-padding">
+    <div class="container">
+        <h2 class="section-title">Discografia</h2>
+
+        <div class="carousel">
+            <div class="carousel-container">
+
+                <!-- I Love You. -->
+                <div class="carousel-item">
+                    <h3>Álbum • 2013 • 11 músicas</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/4xkM0BwLM9H2IUcbYzpcBI?utm_source=generator" 
+                    width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    loading="lazy"></iframe>
+                </div>
+
+                <!-- I Love You (edição de 10º aniversário)-->
+                <div class="carousel-item">
+                    <h3>Álbum • 2013 • 11 músicas</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" 
+                    src="https://open.spotify.com/embed/album/5n7S9xN6tYY8aGJU3kE0Va?utm_source=generator" 
+                    width="100%" height="352" frameBorder="0" allowfullscreen="" 
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+
+                 <div class="carousel-item">
+                    <h3>Álbum • 2015 • 15 músicas</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/18iFxjZugvKhuNNMbLjZJF?utm_source=generator"
+                    width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    loading="lazy"></iframe>
+                </div>
+                <div class="carousel-item">
+                    <h3>Álbum • 2015 • 11 músicas</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/4Vl7pjtdrmtt425KSO0Qbl?utm_source=generator" 
+                    width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    loading="lazy"></iframe>
+                </div>
+                <div class="carousel-item">
+                    <h3>Álbum • 2018 • 22 músicas</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/0ODLCdHBFVvKwJGeSfd1jy?utm_source=generator" 
+                    width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    loading="lazy"></iframe>
+                </div>
+                <div class="carousel-item">
+                    <h3>Álbum • 2018 • 21 músicas</h3>
+                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/4uNgt1uQs6wZRm4giB3shX?utm_source=generator" 
+                width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                loading="lazy"></iframe>
+                </div>
+                <div class="carousel-item">
+                    <h3>Álbum • 2020 • 11 músicas</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/4uNgt1uQs6wZRm4giB3shX?utm_source=generator" 
+                    width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    loading="lazy"></iframe>
+                </div>
+                <div class="carousel-item">
+                    <h3>Álbum • 2020 • 15 músicas</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/2JyArayVlT6t3MVWLLdSwZ?utm_source=generator" 
+                    width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    loading="lazy"></iframe>
+                </div>
+                <div class="carousel-item">
+                    <h3>Álbum • 2025 • 15 músicas</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1xsGQbqvVDIq3sCJDUzQZv?utm_source=generator" 
+                    width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="carousel-nav">
+                <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Turnê -->
+    <section id="tour" class="section-padding dark-bg">
+        <div class="container">
+            <h2 class="section-title">THE WOURLD TOUR 2026</h2>
+            <p class="subtitle">Datas selecionadas (mais datas no site oficial)</p>
+            <div class="schedule-list">
+                <div class="schedule-item"><div class="schedule-time">28 Mar</div><div class="info"><h3>Austin, TX - Moody Center</h3></div></div>
+                <div class="schedule-item"><div class="schedule-time">31 Mar</div><div class="info"><h3>Fort Worth, TX - Dickies Arena</h3></div></div>
+                <div class="schedule-item"><div class="schedule-time">10 Abr</div><div class="info"><h3>Washington, DC - The Anthem</h3></div></div>
+                <div class="schedule-item"><div class="schedule-time">14 Abr</div><div class="info"><h3>New York, NY - Madison Square Garden</h3></div></div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Ingressos -->
+    <section id="tickets" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Ingressos</h2>
+            <a href="https://www.ticketmaster.com/the-neighbourhood-tickets/artist/2164718" class="btn" target="_blank">Ticketmaster</a>
+            <a href="https://www.songkick.com/artists/636848-neighbourhood" class="btn" target="_blank">Songkick</a>
+        </div>
+       <footer>
+           <p>Fan-site não oficial • © 2025 The Neighbourhood vibes 🖤</p>
+           <div class="social-links">
+               <a href="https://www.instagram.com/thenbhd/"><i class="fab fa-instagram"></i></a>
+               <a href="https://open.spotify.com/artist/77SW9BnxTywkhCz5joO3f7"><i class="fab fa-spotify"></i></a>
+           </div>
+           <div class="map-container">
+            <iframe src="https://www.google.com/maps/d/embed?mid=19_Ajx0qOHPLpQf0sajeptyn2lyXiSlI&ehbc=2E312F" width="640" height="480"></iframe>
+    </section>
+           </div>
+       </div>
+       </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
